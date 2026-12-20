@@ -1,0 +1,27 @@
+# Fine-tuning configuration (read by scripts/03_train.py; passed to ultralytics YOLO.train)
+# Hardware used: Intel Core i5-1235U (10 cores), 16 GB RAM, NO GPU -> CPU training.
+model: yolov8n.pt            # same architecture as the baseline (COCO-pretrained YOLOv8n)
+data: configs/visdrone.yaml  # train = VisDrone2019-DET-train, val = VisDrone2019-DET-val
+epochs: 12                   # limited by CPU-only compute (about 34 min / epoch)
+batch: 16
+imgsz: 640                   # identical to the baseline evaluation resolution
+optimizer: AdamW
+lr0: 0.001                   # initial learning rate
+lrf: 0.01                    # final lr = lr0 * lrf
+cos_lr: true                 # cosine learning-rate schedule
+momentum: 0.937              # AdamW beta1
+weight_decay: 0.0005
+warmup_epochs: 1
+close_mosaic: 2              # disable mosaic augmentation for the last 2 epochs
+pretrained: true
+seed: 0
+deterministic: true
+patience: 50
+workers: 4
+device: cpu
+cache: false
+plots: true
+save_period: 1               # keep a checkpoint every epoch (allows resuming)
+project: runs
+name: finetune_yolov8n_visdrone
+exist_ok: true

@@ -1,0 +1,263 @@
+{
+  "test_images": 1610,
+  "imgsz": 640,
+  "max_det": 1000,
+  "common_classes": [
+    "person",
+    "bicycle",
+    "car",
+    "motor",
+    "bus",
+    "truck"
+  ],
+  "baseline": {
+    "weights": "yolov8n.pt",
+    "common": {
+      "P": 0.22559000773123772,
+      "R": 0.0729995072901486,
+      "mAP50": 0.05881410254835159,
+      "mAP50-95": 0.03186741658794165,
+      "instances": 73973,
+      "per_class": {
+        "person": {
+          "P": 0.39987319587548803,
+          "R": 0.08202468775107735,
+          "mAP50": 0.07834783067659092,
+          "mAP50-95": 0.03472194530253632,
+          "instances": 27382
+        },
+        "bicycle": {
+          "P": 0.053383446649989376,
+          "R": 0.0015360983102918587,
+          "mAP50": 0.0014967150920699548,
+          "mAP50-95": 0.0005102312437734659,
+          "instances": 1302
+        },
+        "car": {
+          "P": 0.4048054670460352,
+          "R": 0.209543507165017,
+          "mAP50": 0.196227607034854,
+          "mAP50-95": 0.10725025225729226,
+          "instances": 33845
+        },
+        "motor": {
+          "P": 0.221965735739167,
+          "R": 0.009751924721984603,
+          "mAP50": 0.009966430316501037,
+          "mAP50-95": 0.004508858013423434,
+          "instances": 5845
+        },
+        "bus": {
+          "P": 0.11987206270206235,
+          "R": 0.04149659863945578,
+          "mAP50": 0.02174444653453305,
+          "mAP50-95": 0.017219793049634273,
+          "instances": 2940
+        },
+        "truck": {
+          "P": 0.1536401383746843,
+          "R": 0.09364422715306506,
+          "mAP50": 0.04510158563556059,
+          "mAP50-95": 0.02699341966099016,
+          "instances": 2659
+        }
+      }
+    },
+    "coco": {
+      "AP": 0.03162898283089314,
+      "AP50": 0.05891095615079598,
+      "AP75": 0.029645273145219447,
+      "AP_small": 0.00865513820664859,
+      "AP_medium": 0.0687569076073115,
+      "AP_large": 0.206064556777999,
+      "AR@500": 0.0854555511705405,
+      "AR_small": 0.019757847194715735,
+      "AR_medium": 0.16377980139217352,
+      "AR_large": 0.37764835255121015,
+      "summary": "Running per image evaluation...\nEvaluate annotation type *bbox*\nDONE (t=75.93s).\nAccumulating evaluation results...\nDONE (t=3.29s).\n Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.032\n Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=500 ] = 0.059\n Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=500 ] = 0.030\n Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=500 ] = 0.009\n Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=500 ] = 0.069\n Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=500 ] = 0.206\n Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.051\n Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.081\n Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=500 ] = 0.085\n Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=500 ] = 0.020\n Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=500 ] = 0.164\n Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=500 ] = 0.378\n"
+    },
+    "operating_point": {
+      "conf_threshold": 0.25,
+      "iou_threshold": 0.5,
+      "TP": 5190,
+      "FP": 2054,
+      "FN": 68783,
+      "precision": 0.7164549972390944,
+      "recall": 0.07016073432198235,
+      "FP_per_image": 1.2757763975155278,
+      "recall_by_size": {
+        "small": 0.013339960238568588,
+        "medium": 0.17388651616839537,
+        "large": 0.3440405748098056
+      },
+      "gt_by_size": {
+        "small": 50300,
+        "medium": 21307,
+        "large": 2366
+      },
+      "mean_conf_TP": 0.488144990485987,
+      "mean_conf_FP": 0.36515811004448306
+    },
+    "density": {
+      "sparse (<= 25 obj)": {
+        "images": 541,
+        "P": 0.2637737893107549,
+        "R": 0.09177650170230188,
+        "mAP50": 0.0759392620400174,
+        "mAP50-95": 0.04540409622182149,
+        "instances": 8260
+      },
+      "medium (25-47 obj)": {
+        "images": 544,
+        "P": 0.18965495378943165,
+        "R": 0.06965445044987441,
+        "mAP50": 0.056536063050814045,
+        "mAP50-95": 0.03155942213962606,
+        "instances": 19548
+      },
+      "crowded (> 47 obj)": {
+        "images": 525,
+        "P": 0.22104675496940232,
+        "R": 0.0671459476950542,
+        "mAP50": 0.05643258704060746,
+        "mAP50-95": 0.028830186669784985,
+        "instances": 46165
+      }
+    },
+    "speed": {
+      "images": 300,
+      "preprocess_ms": 1.9759323304363836,
+      "inference_ms": 46.01614933499756,
+      "postprocess_ms": 1.3347703292189788,
+      "total_ms": 49.32685199465292,
+      "FPS_inference_only": 21.731501102363005,
+      "FPS_end_to_end": 20.272933697621752,
+      "wall_clock_ms_per_image_incl_jpeg_decode": 59.67509099980816
+    }
+  },
+  "finetuned": {
+    "weights": "C:\\Users\\HP\\Desktop\\CV Theory\\YOLOv8-SmallObject-VisDrone\\weights\\best.pt",
+    "common": {
+      "P": 0.44266617704358996,
+      "R": 0.29898875262682373,
+      "mAP50": 0.28333108845401167,
+      "mAP50-95": 0.15975367872021,
+      "instances": 73973,
+      "per_class": {
+        "person": {
+          "P": 0.43916310688677124,
+          "R": 0.17314294061792418,
+          "mAP50": 0.16756377576111642,
+          "mAP50-95": 0.06272353842755499,
+          "instances": 27382
+        },
+        "bicycle": {
+          "P": 0.22015536161129318,
+          "R": 0.017665130568356373,
+          "mAP50": 0.018799046524705126,
+          "mAP50-95": 0.006708443440276102,
+          "instances": 1302
+        },
+        "car": {
+          "P": 0.6079704900195101,
+          "R": 0.6630369824403461,
+          "mAP50": 0.6603600090739962,
+          "mAP50-95": 0.3849459370965079,
+          "instances": 33845
+        },
+        "motor": {
+          "P": 0.39080581496185923,
+          "R": 0.17964071856287425,
+          "mAP50": 0.15539532738252013,
+          "mAP50-95": 0.05612292137648128,
+          "instances": 5845
+        },
+        "bus": {
+          "P": 0.5753298155275092,
+          "R": 0.44829931972789117,
+          "mAP50": 0.42976645956748294,
+          "mAP50-95": 0.28456929206291603,
+          "instances": 2940
+        },
+        "truck": {
+          "P": 0.4225724732545971,
+          "R": 0.3121474238435502,
+          "mAP50": 0.2681019124142493,
+          "mAP50-95": 0.163451939917524,
+          "instances": 2659
+        }
+      }
+    },
+    "coco": {
+      "AP": 0.15865610607983135,
+      "AP50": 0.28368905261960237,
+      "AP75": 0.16237038773590115,
+      "AP_small": 0.05788852896454551,
+      "AP_medium": 0.2441998919750961,
+      "AP_large": 0.401818524189325,
+      "AR@500": 0.2588362154434823,
+      "AR_small": 0.11971091372925723,
+      "AR_medium": 0.4095639387099554,
+      "AR_large": 0.5714217514974589,
+      "summary": "Running per image evaluation...\nEvaluate annotation type *bbox*\nDONE (t=172.64s).\nAccumulating evaluation results...\nDONE (t=6.94s).\n Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.159\n Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=500 ] = 0.284\n Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=500 ] = 0.162\n Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=500 ] = 0.058\n Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=500 ] = 0.244\n Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=500 ] = 0.402\n Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.173\n Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.250\n Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=500 ] = 0.259\n Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=500 ] = 0.120\n Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=500 ] = 0.410\n Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=500 ] = 0.571\n"
+    },
+    "operating_point": {
+      "conf_threshold": 0.25,
+      "iou_threshold": 0.5,
+      "TP": 27910,
+      "FP": 14720,
+      "FN": 46063,
+      "precision": 0.6547032606145906,
+      "recall": 0.3772998256120476,
+      "FP_per_image": 9.142857142857142,
+      "recall_by_size": {
+        "small": 0.22443339960238567,
+        "medium": 0.691087436053879,
+        "large": 0.801352493660186
+      },
+      "gt_by_size": {
+        "small": 50300,
+        "medium": 21307,
+        "large": 2366
+      },
+      "mean_conf_TP": 0.5697508203346897,
+      "mean_conf_FP": 0.3609721136583096
+    },
+    "density": {
+      "sparse (<= 25 obj)": {
+        "images": 541,
+        "P": 0.4945280814247428,
+        "R": 0.36055636491627724,
+        "mAP50": 0.3525939185831115,
+        "mAP50-95": 0.2124754584784537,
+        "instances": 8260
+      },
+      "medium (25-47 obj)": {
+        "images": 544,
+        "P": 0.4728517760627988,
+        "R": 0.3032813641061614,
+        "mAP50": 0.2926218405443439,
+        "mAP50-95": 0.1645850945232177,
+        "instances": 19548
+      },
+      "crowded (> 47 obj)": {
+        "images": 525,
+        "P": 0.4252585385290522,
+        "R": 0.2795994499025,
+        "mAP50": 0.25787466485152905,
+        "mAP50-95": 0.14174485824733657,
+        "instances": 46165
+      }
+    },
+    "speed": {
+      "images": 300,
+      "preprocess_ms": 1.8480993314490963,
+      "inference_ms": 40.72101733686092,
+      "postprocess_ms": 1.2298656646938373,
+      "total_ms": 43.798982333003856,
+      "FPS_inference_only": 24.55734324433967,
+      "FPS_end_to_end": 22.831580706533217,
+      "wall_clock_ms_per_image_incl_jpeg_decode": 52.28562366644231
+    }
+  }
+}
